@@ -2,7 +2,9 @@
 
 **致敬《阴暗森林 Darkwood》的纯浏览器 WebGL2 俯视角生存恐怖引擎：零游戏引擎依赖、零外链资源、最终离线包仅 369 KB，完整实现 2D 视野锥射线阴影、WebGL2 延迟法线光影、拖拽家具堵门与全套自动化视觉/物理验收门禁。**
 
-[English](./README.md) | [简体中文](./README_CN.md) | [架构深度解析](./docs/ARCHITECTURE.md) | [工程与美术红线](./DESIGN_INVARIANTS.md)
+[English](./README.md) | [简体中文](./README_CN.md) | [在线试玩](https://stdwang.github.io/Darkwood_Web/) | [架构深度解析](./docs/ARCHITECTURE.md) | [工程与美术红线](./DESIGN_INVARIANTS.md)
+
+> 如果这个纯浏览器 WebGL2 引擎和自动化门禁实践对你有启发，欢迎点个 **Star ⭐** 支持一下！
 
 ---
 
@@ -28,7 +30,7 @@
    - 正常帧 **156 drawCalls**（预算 ≤ 180），7,200 帧无头物理压测 **p95 仅 0.112 ms**。
 3. **硬核俯视角动作与庇护所防御（`src/game/engine.ts`）**
    - 固定步长 `FIXED_DT = 1/60`、三段蓄力重击 + `0.055s` 顿帧 `hitStop`、带 `0.18s` 无敌帧的闪避急退，以及**按 `E` 拖拽沙发/木柜堵住破损门窗**。
-4. **极致轻量化：369 KB 纯离线单包（`npm run build:minitool`）**
+4. **极致轻量化：369 KB 纯离线单文件构建（`npm run build:single`）**
    - 零外部 CDN、零字体外链、纯程序化 Web Audio 分层拟音（`src/game/audio.ts`），打开即玩。
 5. **AI 时代稀缺的“自动化主美 + QA 门禁体系”（`tools/checks/`）**
    - 不靠肉眼盲测 AI 改的代码，用脚本把主观视觉与手感固化为 CI 级硬指标：
@@ -48,9 +50,8 @@ npm install
 # 2. 启动本地开发服 (http://localhost:3000)
 npm run dev
 
-# 3. 打包单文件离线 HTML / 369 KB 离线小工具包
+# 3. 打包单文件离线 HTML
 npm run build:single
-npm run build:minitool
 
 # 4. 运行自动化物理与视觉验收门禁
 npm run check:t1

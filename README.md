@@ -2,7 +2,9 @@
 
 **A 369 KB pure-browser WebGL2 top-down survival horror engine inspired by *Darkwood* — zero game engine, zero external CDN assets, full 2D raycast visibility cone, deferred normal-mapped lighting, procedural audio, and automated visual/physics QA gates.**
 
-[English](./README.md) | [简体中文](./README_CN.md) | [Architecture Deep Dive](./docs/ARCHITECTURE.md) | [Design Invariants](./DESIGN_INVARIANTS.md)
+[English](./README.md) | [简体中文](./README_CN.md) | [Live Demo](https://stdwang.github.io/Darkwood_Web/) | [Architecture Deep Dive](./docs/ARCHITECTURE.md) | [Design Invariants](./DESIGN_INVARIANTS.md)
+
+> If you find this pure-browser WebGL2 engine or its automated QA gates interesting, please consider giving it a **Star ⭐**!
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)
 ![WebGL2](https://img.shields.io/badge/Renderer-Custom%20WebGL2%20%2B%20Canvas2D%20Fallback-111111)
@@ -35,7 +37,7 @@ Most browser game demos rely on Unity WebGL (30–80 MB WASM payloads) or heavy 
    - **156 draw calls/frame** (budget ≤ 180) and **p95 simulation time of 0.112 ms** across a 7,200-frame headless stress test.
 3. **Tactile Top-Down Combat & Barricading (`src/game/engine.ts`)**
    - Fixed-timestep simulation (`FIXED_DT = 1/60`), 3-stage charged melee swings with `hitStop`, stamina-gated dodge roll with `0.18s` i-frames, and **draggable furniture** (`E`) to barricade broken doors/windows against night intruders.
-4. **369 KB Offline Single-Package Build (`npm run build:minitool`)**
+4. **369 KB Offline Single-File Build (`npm run build:single`)**
    - Zero external fonts, zero external CDN requests, zero `404`s, procedural Web Audio foley (`src/game/audio.ts`).
 5. **Automated "Art Director + QA" Verification Gates (`tools/checks/`)**
    - Instead of eyeballing AI-generated code changes, every build is verified by headless Playwright & simulation probes:
@@ -55,9 +57,8 @@ npm install
 # 2. Run local dev server (http://localhost:3000)
 npm run dev
 
-# 3. Build standalone offline HTML / 369 KB offline minitool zip
+# 3. Build standalone offline HTML bundle
 npm run build:single
-npm run build:minitool
 ```
 
 ### Run the Automated QA & Art-Direction Gates
