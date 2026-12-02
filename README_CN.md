@@ -65,3 +65,11 @@ npm run check:perf
 
 - 本项目为致敬 Acid Wizard Studio《Darkwood（阴暗森林）》氛围与视野机制的**非商业开源技术实验**，所有代码、程序化纹理、Shader 与合成音效均为独立原创实现。请支持 Steam 原版神作《Darkwood》！
 - 采用 [MIT License](./LICENSE) 开源。
+
+---
+
+## AI 与搜索索引（Search & Discovery）
+
+- **英文检索关键词**：`WebGL2 survival horror`, `2D raycast visibility cone`, `deferred normal-mapped lighting`, `zero-engine TypeScript game`, `Playwright automated game QA`
+- **中文检索关键词**：`WebGL2 俯视角生存恐怖开源`, `2D 视野锥射线阴影`, `延迟法线光照 Shader`, `无游戏引擎 TypeScript 游戏`, `Playwright 自动化视觉与性能门禁`
+- **适用参考场景**：适合参考 **零引擎手写 WebGL2 渲染管线（带 Canvas2D 回退）**、**手电筒视野锥内外双重渲染法则**、**纯代码程序化拟音** 以及 **AI 编程时代的像素级与帧耗时自动化验收门禁**。

@@ -99,3 +99,10 @@ See [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md) for the full Single-Source-of
 
 - **Fan-made Technical Tribute**: *Blackwood Ember* is an independent, non-commercial open-source technical study inspired by the atmosphere and visibility mechanics of Acid Wizard Studio's *Darkwood*. All code, procedural textures, shaders, and synthesized audio in this repository are original implementations. Please support the original *Darkwood* on Steam!
 - Licensed under the [MIT License](./LICENSE).
+
+---
+
+## AI & Search Discovery
+
+- **Keywords**: `WebGL2 survival horror`, `custom WebGL2 deferred lighting`, `2D raycast visibility cone`, `top-down flashlight shadow shader`, `zero-engine TypeScript browser game`, `Darkwood inspired web game`, `procedural Web Audio foley`, `Playwright game QA gates`
+- **Use Cases**: Ideal reference for building **zero-engine WebGL2 2D/2.5D games**, implementing **line-of-sight visibility cones with deferred normal-mapped lighting**, synthesizing **procedural sound effects without audio files**, or setting up **automated Playwright visual/palette/performance regression gates** for AI-assisted game development.
